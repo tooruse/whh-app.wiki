@@ -24,7 +24,7 @@ Browser Credentials (Chrome and Firefox)
 Keylogging
 > * When started, this keylogger outputs key presses to a log
 >   file in the directory: %USERPROFILE%\AppData\Local\Packages\Microsoft.Messaging_8wekyb3d8bbwe\
-> * Upon restart, a new log file in the same directory will be generated.
+> * Upon restarting the keylogger, a new log file in the same directory will be generated.
 
 Privilege Escalation
 > * This function currently utilizes 2 methods of attempting to escalate the current user's privileges.
